@@ -22,6 +22,20 @@ packages/api-gateway/src/Controller/v1/PaymentsController.ts
       "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 10,
+    "ai_accepted": 10,
+    "git_diff_deleted_lines": 8,
+    "git_diff_added_lines": 10,
+    "tool_model_breakdown": {
+      "cursor::claude-sonnet-5-5": {
+        "ai_additions": 10,
+        "ai_accepted": 10
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -53,6 +67,12 @@ packages/api-gateway/src/Controller/v1/PaymentsController.ts
         "cache_read_input_tokens": 6390598
       }
     }
+  },
+  "activity": {
+    "added_sloc": 10,
+    "deleted_sloc": 8,
+    "checkpoints": 6,
+    "span_seconds": 5
   },
   "proton_build": "1.7.6-proton.8"
 }
