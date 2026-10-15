@@ -1,0 +1,49 @@
+packages/api-gateway/src/Controller/v1/PaymentsController.ts
+  s_ff78a9f5817263::t_83435fefcd913e 55
+  s_ff78a9f5817263::t_9bf168535aac64 157
+  s_ff78a9f5817263::t_b32227bd8dfa29 164-172
+  s_ff78a9f5817263::t_597350dd412bd1 173-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9bcf082ebd30b7de1712e9df19c88f41404ac0fe",
+  "prompts": {},
+  "sessions": {
+    "s_ff78a9f5817263": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a52618ef-8165-4f5a-be15-2a3bbe106a57",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": null
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 4,
+        "output_tokens": 586,
+        "cache_creation_input_tokens": 970,
+        "cache_read_input_tokens": 247554
+      },
+      "by_tool_model": {
+        "cursor::claude-sonnet-5-5": {
+          "input_tokens": 4,
+          "output_tokens": 586,
+          "cache_creation_input_tokens": 970,
+          "cache_read_input_tokens": 247554
+        }
+      }
+    },
+    "by_prompt": {
+      "s_ff78a9f5817263": {
+        "input_tokens": 4,
+        "output_tokens": 586,
+        "cache_creation_input_tokens": 970,
+        "cache_read_input_tokens": 247554
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
