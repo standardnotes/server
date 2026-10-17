@@ -26,6 +26,20 @@ packages/auth/src/Controller/SubscriptionInvitesController.spec.ts
       "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 32,
+    "ai_accepted": 32,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 32,
+    "tool_model_breakdown": {
+      "cursor::composer-2.5": {
+        "ai_additions": 32,
+        "ai_accepted": 32
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -57,6 +71,11 @@ packages/auth/src/Controller/SubscriptionInvitesController.spec.ts
         "cache_read_input_tokens": 957184
       }
     }
+  },
+  "activity": {
+    "added_sloc": 29,
+    "checkpoints": 7,
+    "span_seconds": 6
   },
   "proton_build": "1.7.6-proton.8"
 }
