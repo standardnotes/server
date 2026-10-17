@@ -26,6 +26,20 @@ packages/auth/src/Domain/UseCase/AcceptSharedSubscriptionInvitation/AcceptShared
       "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 1,
+    "ai_additions": 32,
+    "ai_accepted": 32,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 33,
+    "tool_model_breakdown": {
+      "cursor::composer-2.5": {
+        "ai_additions": 32,
+        "ai_accepted": 32
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
