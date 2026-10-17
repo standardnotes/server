@@ -16,6 +16,20 @@ packages/api-gateway/src/Controller/v1/SharedVaultsController.ts
       "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 1,
+    "ai_accepted": 1,
+    "git_diff_deleted_lines": 1,
+    "git_diff_added_lines": 1,
+    "tool_model_breakdown": {
+      "cursor::claude-sonnet-5-5": {
+        "ai_additions": 1,
+        "ai_accepted": 1
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -63,6 +77,12 @@ packages/api-gateway/src/Controller/v1/SharedVaultsController.ts
         "cache_read_input_tokens": 1514031
       }
     }
+  },
+  "activity": {
+    "added_sloc": 2,
+    "deleted_sloc": 2,
+    "checkpoints": 2,
+    "span_seconds": 458
   },
   "proton_build": "1.7.6-proton.8"
 }
