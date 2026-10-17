@@ -1,0 +1,62 @@
+packages/auth/src/Domain/UseCase/AcceptSharedSubscriptionInvitation/AcceptSharedSubscriptionInvitation.spec.ts
+  s_ff78a9f5817263::t_70e402dcff9079 91
+  s_ff78a9f5817263::t_e6876c490f5c9d 173-189
+  s_ff78a9f5817263::t_6bb6d47ba462ef 130
+packages/auth/src/Controller/SubscriptionInvitesController.ts
+  s_ff78a9f5817263::t_ef152059efae39 49
+packages/auth/src/Controller/SubscriptionInvitesController.spec.ts
+  s_ff78a9f5817263::t_01de088013b58e 142,147,161,166
+packages/auth/src/Infra/InversifyExpressUtils/Base/BaseSubscriptionInvitesController.ts
+  s_ff78a9f5817263::t_86c26c370fa24f 33
+packages/auth/src/Domain/UseCase/AcceptSharedSubscriptionInvitation/AcceptSharedSubscriptionInvitation.ts
+  s_ff78a9f5817263::t_612d838626e7b6 61-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a9ccf2e02c097b9ed8708b9ae60c57f3043299d4",
+  "prompts": {},
+  "sessions": {
+    "s_ff78a9f5817263": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a52618ef-8165-4f5a-be15-2a3bbe106a57",
+        "model": "composer-2.5"
+      },
+      "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 5885,
+        "output_tokens": 2866,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 397056
+      },
+      "by_tool_model": {
+        "cursor::composer-2.5": {
+          "input_tokens": 5885,
+          "output_tokens": 2866,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 397056
+        }
+      },
+      "tool_uses": {
+        "grep": 2,
+        "mcp:searchjiraissuesusingjql": 1,
+        "read": 1,
+        "shell": 5
+      }
+    },
+    "by_prompt": {
+      "s_ff78a9f5817263": {
+        "input_tokens": 5885,
+        "output_tokens": 2866,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 397056
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
