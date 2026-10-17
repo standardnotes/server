@@ -1,0 +1,20 @@
+packages/api-gateway/src/Controller/v1/SharedVaultsController.ts
+  s_ff78a9f5817263::t_e77736838fb9c6 51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9d2228456efb7193a17e31cb317a2dcee09157b9",
+  "prompts": {},
+  "sessions": {
+    "s_ff78a9f5817263": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a52618ef-8165-4f5a-be15-2a3bbe106a57",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
