@@ -27,6 +27,20 @@ packages/auth/src/Domain/UseCase/DeleteOtherSessionsForUser.spec.ts
       "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 63,
+    "ai_accepted": 63,
+    "git_diff_deleted_lines": 1,
+    "git_diff_added_lines": 63,
+    "tool_model_breakdown": {
+      "cursor::composer-2.5": {
+        "ai_additions": 63,
+        "ai_accepted": 63
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -60,6 +74,12 @@ packages/auth/src/Domain/UseCase/DeleteOtherSessionsForUser.spec.ts
         "cache_read_input_tokens": 7672243
       }
     }
+  },
+  "activity": {
+    "added_sloc": 56,
+    "deleted_sloc": 1,
+    "checkpoints": 10,
+    "span_seconds": 8
   },
   "proton_build": "1.7.6-proton.8"
 }
