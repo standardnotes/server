@@ -1,0 +1,70 @@
+packages/syncing-server/src/Bootstrap/Container.ts
+  s_50e759cfcd8757::t_42a8ae86ee7ba0 532-536
+packages/auth/src/Infra/InversifyExpressUtils/Middleware/AdminKeyMiddleware.ts
+  s_50e759cfcd8757::t_10038e57d8d87c 36
+packages/auth/src/Infra/InversifyExpressUtils/Middleware/AdminKeyMiddleware.spec.ts
+  s_50e759cfcd8757::t_e182c81fad1948 52,55-57
+.env.sample
+  s_50e759cfcd8757::t_e90b39767ba33a 26
+packages/auth/.env.sample
+  s_50e759cfcd8757::t_1232a02617b0af 11-13
+docker/docker-entrypoint.sh
+  s_50e759cfcd8757::t_c9d63c138bdb85 180
+packages/home-server/.env.sample
+  s_50e759cfcd8757::t_762b337d286780 8
+packages/auth/src/Bootstrap/Container.ts
+  s_50e759cfcd8757::t_0569926e9bda99 362
+packages/syncing-server/.env.sample
+  s_50e759cfcd8757::t_77af44927ac825 48-49
+packages/syncing-server/src/Infra/InversifyExpressUtils/Middleware/AdminKeyMiddleware.ts
+  s_50e759cfcd8757::t_50cacc75e80cc6 36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2f99c59622ccd3c2c5f6736a3461d6de29b6c0b3",
+  "prompts": {},
+  "sessions": {
+    "s_50e759cfcd8757": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1131d54e-8cab-49d3-81fa-9dadbde48404",
+        "model": "default"
+      },
+      "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 471010,
+        "output_tokens": 8696,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 4617792
+      },
+      "by_tool_model": {
+        "cursor::default": {
+          "input_tokens": 471010,
+          "output_tokens": 8696,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 4617792
+        }
+      },
+      "tool_uses": {
+        "grep": 18,
+        "read": 17,
+        "shell": 1,
+        "write": 13
+      }
+    },
+    "by_prompt": {
+      "s_50e759cfcd8757": {
+        "input_tokens": 471010,
+        "output_tokens": 8696,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 4617792
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
