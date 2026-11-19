@@ -1,0 +1,51 @@
+docker/docker-entrypoint.sh
+  s_50e759cfcd8757::t_777e93174cebe2 181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6cd19abd256f99535bbc83ee4969f7cfc39bf2a9",
+  "prompts": {},
+  "sessions": {
+    "s_50e759cfcd8757": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1131d54e-8cab-49d3-81fa-9dadbde48404",
+        "model": "default"
+      },
+      "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 5085,
+        "output_tokens": 1736,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 1379392
+      },
+      "by_tool_model": {
+        "cursor::default": {
+          "input_tokens": 5085,
+          "output_tokens": 1736,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 1379392
+        }
+      },
+      "tool_uses": {
+        "grep": 5,
+        "read": 4,
+        "write": 1
+      }
+    },
+    "by_prompt": {
+      "s_50e759cfcd8757": {
+        "input_tokens": 5085,
+        "output_tokens": 1736,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 1379392
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
