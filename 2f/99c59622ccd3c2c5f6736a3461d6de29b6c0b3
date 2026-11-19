@@ -34,6 +34,20 @@ packages/syncing-server/src/Infra/InversifyExpressUtils/Middleware/AdminKeyMiddl
       "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 20,
+    "ai_accepted": 20,
+    "git_diff_deleted_lines": 21,
+    "git_diff_added_lines": 20,
+    "tool_model_breakdown": {
+      "cursor::default": {
+        "ai_additions": 20,
+        "ai_accepted": 20
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -65,6 +79,12 @@ packages/syncing-server/src/Infra/InversifyExpressUtils/Middleware/AdminKeyMiddl
         "cache_read_input_tokens": 4617792
       }
     }
+  },
+  "activity": {
+    "added_sloc": 23,
+    "deleted_sloc": 22,
+    "checkpoints": 13,
+    "span_seconds": 423
   },
   "proton_build": "1.7.6-proton.8"
 }
