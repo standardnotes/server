@@ -1,0 +1,121 @@
+packages/syncing-server/src/Bootstrap/Types.ts
+  s_50e759cfcd8757::t_30c0564d96cf6b 25-26
+packages/auth/src/Bootstrap/Types.ts
+  s_50e759cfcd8757::t_7e663211a604bc 287
+packages/syncing-server/src/Domain/Item/ItemRepositoryInterface.ts
+  s_50e759cfcd8757::t_e57f2ef8e55a11 26
+packages/syncing-server/src/Infra/InversifyExpressUtils/Middleware/AdminKeyMiddleware.ts
+  s_50e759cfcd8757::t_52f6070c96b31e 1-49
+packages/syncing-server/bin/server.ts
+  s_50e759cfcd8757::t_2a544d49395e78 5
+packages/syncing-server/src/Bootstrap/Container.ts
+  s_50e759cfcd8757::t_4caed9125f0734 532-533
+  s_50e759cfcd8757::t_5a7a9a14cc0b03 39
+packages/syncing-server/src/Infra/TypeORM/SQLItemRepository.ts
+  s_50e759cfcd8757::t_a520de3082a538 306-325
+packages/auth/src/Infra/InversifyExpressUtils/AnnotatedAdminController.ts
+  s_50e759cfcd8757::t_5d023335ca7195 19,31-32
+  s_50e759cfcd8757::t_53a99c8190e09c 47
+  s_50e759cfcd8757::t_711bd13425d1e5 46,48-60
+packages/syncing-server/src/Infra/InversifyExpressUtils/AnnotatedAdminController.ts
+  s_50e759cfcd8757::t_1aa54e700d61e6 1,4-8,13,15-25
+  s_50e759cfcd8757::t_f113efd42e3cd0 2
+  s_50e759cfcd8757::t_71cf75132dc07d 14
+  s_50e759cfcd8757::t_37d8ea10e8b6f7 3,9-12
+packages/auth/src/Domain/UseCase/GetUserAccountAdminInfo/GetUserAccountAdminInfo.spec.ts
+  s_1f8cd189c6effc::t_2487c0367d8211 11-12
+  s_1f8cd189c6effc::t_4e847b1a0c2e5d 50,53-54,56,60-61,64,66,71,73-134,136-138,147,151,155
+  s_1f8cd189c6effc::t_1efb984baed0e1 1-10,13-49,51-52,55,57-59,62-63,65,67-70,72,135,139-146,148-150,152-154,156
+packages/auth/src/Domain/UseCase/GetUserAccountAdminInfo/GetUserAccountAdminInfo.ts
+  s_1f8cd189c6effc::t_df4334879d6553 85
+  s_1f8cd189c6effc::t_dcb3d53b450965 96
+  s_1f8cd189c6effc::t_b67a06b4f11f13 1-2
+  s_1f8cd189c6effc::t_8185ee4ca8b5b1 44,47,54-62,67,82
+  s_1f8cd189c6effc::t_43940ab514eee0 75
+  s_1f8cd189c6effc::t_b152c90a43db02 3-43,45-46,48-53,63-66,68-74,76-81,83-84,86-95,97-130
+packages/auth/src/Bootstrap/Container.ts
+  s_50e759cfcd8757::t_1b1e0b80e82ea9 1213
+  s_50e759cfcd8757::t_01336f29b401ff 41
+packages/auth/src/Domain/UseCase/GetUserAccountAdminInfo/GetUserAccountAdminInfoDTO.ts
+  s_1f8cd189c6effc::t_8781423561b290 1-3
+packages/auth/src/Domain/UseCase/GetUserAccountAdminInfo/GetUserAccountAdminInfoResponse.ts
+  s_1f8cd189c6effc::t_35a21e504ce007 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9d830cce0d254d7adf261ad502c6d34eb7ff2d7a",
+  "prompts": {},
+  "sessions": {
+    "s_1f8cd189c6effc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6fbbda1a-7f97-4384-b675-15866d1465f7",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
+    },
+    "s_50e759cfcd8757": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1131d54e-8cab-49d3-81fa-9dadbde48404",
+        "model": "default"
+      },
+      "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 14735760,
+        "output_tokens": 617601,
+        "cache_creation_input_tokens": 166895,
+        "cache_read_input_tokens": 135005667
+      },
+      "by_tool_model": {
+        "cursor::claude-sonnet-5-5": {
+          "input_tokens": 34,
+          "output_tokens": 11843,
+          "cache_creation_input_tokens": 166895,
+          "cache_read_input_tokens": 2461219
+        },
+        "cursor::default": {
+          "input_tokens": 14735726,
+          "output_tokens": 605758,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 132544448
+        }
+      },
+      "tool_uses": {
+        "delete": 20,
+        "grep": 961,
+        "mcp:discover": 1,
+        "mcp:executeread": 1,
+        "mcp:getaccessibleatlassianresources": 1,
+        "mcp:searchconfluence": 1,
+        "mcp:searchjiraissuesusingjql": 2,
+        "read": 1115,
+        "readlints": 12,
+        "shell": 182,
+        "webfetch": 1,
+        "websearch": 4,
+        "write": 1076
+      }
+    },
+    "by_prompt": {
+      "s_1f8cd189c6effc": {
+        "input_tokens": 34,
+        "output_tokens": 11843,
+        "cache_creation_input_tokens": 166895,
+        "cache_read_input_tokens": 2461219
+      },
+      "s_50e759cfcd8757": {
+        "input_tokens": 14735726,
+        "output_tokens": 605758,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 132544448
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
