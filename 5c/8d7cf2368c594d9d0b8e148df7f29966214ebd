@@ -16,6 +16,20 @@ packages/auth/src/Domain/UseCase/GetUserAccountAdminInfo/GetUserAccountAdminInfo
       "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 130,
+    "ai_accepted": 130,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 130,
+    "tool_model_breakdown": {
+      "cursor::default": {
+        "ai_additions": 130,
+        "ai_accepted": 130
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -47,6 +61,12 @@ packages/auth/src/Domain/UseCase/GetUserAccountAdminInfo/GetUserAccountAdminInfo
         "cache_read_input_tokens": 282752
       }
     }
+  },
+  "activity": {
+    "added_sloc": 101,
+    "deleted_sloc": 1,
+    "checkpoints": 2,
+    "span_seconds": 15
   },
   "proton_build": "1.7.6-proton.8"
 }
