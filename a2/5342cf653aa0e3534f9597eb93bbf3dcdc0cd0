@@ -20,6 +20,20 @@ packages/auth/src/Infra/InversifyExpressUtils/Base/BaseAuthController.ts
       "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 136,
+    "ai_accepted": 136,
+    "git_diff_deleted_lines": 2,
+    "git_diff_added_lines": 136,
+    "tool_model_breakdown": {
+      "cursor::gpt-5.6-sol": {
+        "ai_additions": 136,
+        "ai_accepted": 136
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -52,6 +66,12 @@ packages/auth/src/Infra/InversifyExpressUtils/Base/BaseAuthController.ts
         "cache_read_input_tokens": 2861823
       }
     }
+  },
+  "activity": {
+    "added_sloc": 121,
+    "deleted_sloc": 3,
+    "checkpoints": 4,
+    "span_seconds": 387
   },
   "proton_build": "1.7.6-proton.8"
 }
