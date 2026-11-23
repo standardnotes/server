@@ -1,0 +1,52 @@
+packages/auth/src/Domain/UseCase/GetUserAccountAdminInfo/GetUserAccountAdminInfo.spec.ts
+  s_50e759cfcd8757::t_9e167282b63df6 161-290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5c8d7cf2368c594d9d0b8e148df7f29966214ebd",
+  "prompts": {},
+  "sessions": {
+    "s_50e759cfcd8757": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1131d54e-8cab-49d3-81fa-9dadbde48404",
+        "model": "default"
+      },
+      "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 64372,
+        "output_tokens": 3327,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 282752
+      },
+      "by_tool_model": {
+        "cursor::default": {
+          "input_tokens": 64372,
+          "output_tokens": 3327,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 282752
+        }
+      },
+      "tool_uses": {
+        "grep": 3,
+        "read": 4,
+        "shell": 2,
+        "write": 2
+      }
+    },
+    "by_prompt": {
+      "s_50e759cfcd8757": {
+        "input_tokens": 64372,
+        "output_tokens": 3327,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 282752
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
