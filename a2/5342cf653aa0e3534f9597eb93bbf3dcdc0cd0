@@ -1,0 +1,57 @@
+packages/auth/src/Infra/InversifyExpressUtils/Base/BaseAuthController.spec.ts
+  s_c4c55e7df6e8aa::t_52663e43abc848 1-84,86-93,95-123
+  s_c4c55e7df6e8aa::t_6949e5d3b22f22 85,94
+packages/auth/src/Infra/InversifyExpressUtils/Base/BaseAuthController.ts
+  s_c4c55e7df6e8aa::t_18c36c3d448c10 99
+  s_c4c55e7df6e8aa::t_efb8d1d83c8427 95-98,100-105,107,126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a25342cf653aa0e3534f9597eb93bbf3dcdc0cd0",
+  "prompts": {},
+  "sessions": {
+    "s_c4c55e7df6e8aa": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e3dd25d6-274e-46c2-a7cd-9797b5bb2555",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 144,
+        "output_tokens": 14881,
+        "cache_creation_input_tokens": 86773,
+        "cache_read_input_tokens": 2861823
+      },
+      "by_tool_model": {
+        "cursor::gpt-5.6-sol": {
+          "input_tokens": 144,
+          "output_tokens": 14881,
+          "cache_creation_input_tokens": 86773,
+          "cache_read_input_tokens": 2861823
+        }
+      },
+      "tool_uses": {
+        "grep": 32,
+        "read": 28,
+        "shell": 10,
+        "websearch": 1,
+        "write": 4
+      }
+    },
+    "by_prompt": {
+      "s_c4c55e7df6e8aa": {
+        "input_tokens": 144,
+        "output_tokens": 14881,
+        "cache_creation_input_tokens": 86773,
+        "cache_read_input_tokens": 2861823
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
