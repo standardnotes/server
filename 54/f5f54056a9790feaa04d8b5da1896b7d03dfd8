@@ -30,6 +30,20 @@ packages/syncing-server/src/Infra/InversifyExpressUtils/AnnotatedFallbackControl
       "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 57,
+    "ai_accepted": 57,
+    "git_diff_deleted_lines": 3,
+    "git_diff_added_lines": 57,
+    "tool_model_breakdown": {
+      "cursor::default": {
+        "ai_additions": 57,
+        "ai_accepted": 57
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -89,6 +103,15 @@ packages/syncing-server/src/Infra/InversifyExpressUtils/AnnotatedFallbackControl
         "cache_read_input_tokens": 2963392
       }
     }
+  },
+  "churn": {
+    "total": 37
+  },
+  "activity": {
+    "added_sloc": 61,
+    "deleted_sloc": 13,
+    "checkpoints": 14,
+    "span_seconds": 292
   },
   "proton_build": "1.7.6-proton.8"
 }
