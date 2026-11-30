@@ -1,0 +1,46 @@
+packages/syncing-server/bin/server.ts
+  s_50e759cfcd8757::t_d983f20f0e3afa 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0219f3c43a26588e99ee34fbd14fa03516a510b1",
+  "prompts": {},
+  "sessions": {
+    "s_50e759cfcd8757": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1131d54e-8cab-49d3-81fa-9dadbde48404",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 6,
+        "output_tokens": 94,
+        "cache_creation_input_tokens": 372,
+        "cache_read_input_tokens": 167197
+      },
+      "by_tool_model": {
+        "cursor::gpt-5.6-sol": {
+          "input_tokens": 6,
+          "output_tokens": 94,
+          "cache_creation_input_tokens": 372,
+          "cache_read_input_tokens": 167197
+        }
+      }
+    },
+    "by_prompt": {
+      "s_50e759cfcd8757": {
+        "input_tokens": 6,
+        "output_tokens": 94,
+        "cache_creation_input_tokens": 372,
+        "cache_read_input_tokens": 167197
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
