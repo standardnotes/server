@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.178.13](https://github.com/standardnotes/server/compare/@standardnotes/auth-server@1.178.12...@standardnotes/auth-server@1.178.13) (2026-12-02)
+
+### Bug Fixes
+
+* Adds auth to admin and internal endpoints ([8399b24](https://github.com/standardnotes/server/commit/8399b244df50b91b16fb66d838cb608f47742e9e))
+* Improves valid subscription picking logic ([e1e9d15](https://github.com/standardnotes/server/commit/e1e9d1555d8c989350c5fc797221c27aa7f9d788))
+* Prevents modifications to invitee's account when cancelling pending sub invite ([ef62494](https://github.com/standardnotes/server/commit/ef62494b154358ea8b406a39f0c118697a1cf7fa))
+* Removes auth token version bypasses ([6395093](https://github.com/standardnotes/server/commit/639509362addfe7204411f9c00afd532f530a585))
+* Updates subscription invites after email change ([bd4df4b](https://github.com/standardnotes/server/commit/bd4df4b06b967f0dc25bfffe78adf3f25c2cbed1))
+
 ## [1.178.12](https://github.com/standardnotes/server/compare/@standardnotes/auth-server@1.178.11...@standardnotes/auth-server@1.178.12) (2026-09-14)
 
 ### Bug Fixes

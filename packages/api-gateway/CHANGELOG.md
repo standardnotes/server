@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.92.9](https://github.com/standardnotes/server/compare/@standardnotes/api-gateway@1.92.8...@standardnotes/api-gateway@1.92.9) (2026-12-02)
+
+### Bug Fixes
+
+* Prevents path injection on subscription tokens endpoints ([8a11c29](https://github.com/standardnotes/server/commit/8a11c29cce22ca78a3ad8973fd7fa872eff9c7bb))
+* Prevents path injection on unsubscribe ([b7d2f36](https://github.com/standardnotes/server/commit/b7d2f3664e005aba6e4df14eb73dc3f2e622f5a2))
+
 ## [1.92.8](https://github.com/standardnotes/server/compare/@standardnotes/api-gateway@1.92.7...@standardnotes/api-gateway@1.92.8) (2026-09-14)
 
 ### Bug Fixes

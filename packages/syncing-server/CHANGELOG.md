@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.136.12](https://github.com/standardnotes/server/compare/@standardnotes/syncing-server@1.136.11...@standardnotes/syncing-server@1.136.12) (2026-12-02)
+
+### Bug Fixes
+
+* Adds missing sender check in messages endpoint ([387dec4](https://github.com/standardnotes/server/commit/387dec4cef72cff3c97958e22af742805a0b6d03))
+* Prevents client from bypassing item ownership check ([dfd4e76](https://github.com/standardnotes/server/commit/dfd4e76c9f6ea22afed173af70edd2b99b88aabb))
+
 ## [1.136.11](https://github.com/standardnotes/server/compare/@standardnotes/syncing-server@1.136.10...@standardnotes/syncing-server@1.136.11) (2026-09-14)
 
 ### Bug Fixes

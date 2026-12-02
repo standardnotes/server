@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.41.9](https://github.com/standardnotes/server/compare/@standardnotes/domain-core@1.41.8...@standardnotes/domain-core@1.41.9) (2026-12-02)
+
+### Bug Fixes
+
+* **domain-core:** allow Node 21+ in engines ([23d6db2](https://github.com/standardnotes/server/commit/23d6db276794b8e159d279b812f403cdbabdd972))
+
 ## [1.41.8](https://github.com/standardnotes/server/compare/@standardnotes/domain-core@1.41.7...@standardnotes/domain-core@1.41.8) (2026-09-09)
 
 ### Bug Fixes

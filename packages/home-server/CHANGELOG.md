@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.23.9](https://github.com/standardnotes/server/compare/@standardnotes/home-server@1.23.8...@standardnotes/home-server@1.23.9) (2026-12-02)
+
+### Bug Fixes
+
+* Adds auth to admin and internal endpoints ([8399b24](https://github.com/standardnotes/server/commit/8399b244df50b91b16fb66d838cb608f47742e9e))
+
 ## [1.23.8](https://github.com/standardnotes/server/compare/@standardnotes/home-server@1.23.7...@standardnotes/home-server@1.23.8) (2026-09-14)
 
 **Note:** Version bump only for package @standardnotes/home-server
