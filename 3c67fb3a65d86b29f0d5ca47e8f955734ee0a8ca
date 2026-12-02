@@ -1,0 +1,79 @@
+packages/auth/src/Domain/SharedSubscription/SharedSubscriptionInvitationRepositoryInterface.ts
+  s_ff78a9f5817263::t_919daee50d518e 15
+packages/auth/src/Domain/UseCase/ChangeCredentials/ChangeCredentials.spec.ts
+  s_ff78a9f5817263::t_b583718a4e6cef 223
+  s_ff78a9f5817263::t_bcf66f58fbf90b 80
+  s_ff78a9f5817263::t_4b68ea4efe31ba 191
+packages/auth/src/Domain/UseCase/ChangeCredentials/ChangeCredentials.ts
+  s_ff78a9f5817263::t_d77568c2d5fc18 116
+packages/auth/src/Infra/TypeORM/TypeORMSharedSubscriptionInvitationRepository.ts
+  s_ff78a9f5817263::t_421944d05fc75c 85,90,93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3c67fb3a65d86b29f0d5ca47e8f955734ee0a8ca",
+  "prompts": {},
+  "sessions": {
+    "s_ff78a9f5817263": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a52618ef-8165-4f5a-be15-2a3bbe106a57",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 8,
+    "ai_accepted": 8,
+    "git_diff_deleted_lines": 9,
+    "git_diff_added_lines": 8,
+    "tool_model_breakdown": {
+      "cursor::claude-opus-5-5": {
+        "ai_additions": 8,
+        "ai_accepted": 8
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 86,
+        "output_tokens": 49142,
+        "cache_creation_input_tokens": 916252,
+        "cache_read_input_tokens": 5398765
+      },
+      "by_tool_model": {
+        "cursor::claude-opus-5-5": {
+          "input_tokens": 86,
+          "output_tokens": 49142,
+          "cache_creation_input_tokens": 916252,
+          "cache_read_input_tokens": 5398765
+        }
+      },
+      "tool_uses": {
+        "read": 2,
+        "shell": 17,
+        "write": 25
+      }
+    },
+    "by_prompt": {
+      "s_ff78a9f5817263": {
+        "input_tokens": 86,
+        "output_tokens": 49142,
+        "cache_creation_input_tokens": 916252,
+        "cache_read_input_tokens": 5398765
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 128,
+    "deleted_sloc": 127,
+    "checkpoints": 24,
+    "span_seconds": 2578
+  },
+  "proton_build": "1.7.6-proton.8"
+}

@@ -1,0 +1,78 @@
+packages/api-gateway/src/Controller/v2/PaymentsControllerV2.ts
+  s_ff78a9f5817263::t_4d1f8d5ae52160 48,58,68
+packages/api-gateway/src/Controller/v1/PaymentsController.ts
+  s_ff78a9f5817263::t_409530a1016e0f 118
+  s_ff78a9f5817263::t_442dd598fd6207 108
+  s_ff78a9f5817263::t_29434f2c2e1239 128-130
+  s_ff78a9f5817263::t_f1d8a9fb73c9ef 98
+  s_ff78a9f5817263::t_9054210f79e749 140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7f7fdc62ab5eedb82a64e122a962b2e3788c3415",
+  "prompts": {},
+  "sessions": {
+    "s_ff78a9f5817263": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a52618ef-8165-4f5a-be15-2a3bbe106a57",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 10,
+    "ai_accepted": 10,
+    "git_diff_deleted_lines": 8,
+    "git_diff_added_lines": 10,
+    "tool_model_breakdown": {
+      "cursor::claude-sonnet-5-5": {
+        "ai_additions": 10,
+        "ai_accepted": 10
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 86,
+        "output_tokens": 40520,
+        "cache_creation_input_tokens": 1177980,
+        "cache_read_input_tokens": 6390598
+      },
+      "by_tool_model": {
+        "cursor::claude-sonnet-5-5": {
+          "input_tokens": 86,
+          "output_tokens": 40520,
+          "cache_creation_input_tokens": 1177980,
+          "cache_read_input_tokens": 6390598
+        }
+      },
+      "tool_uses": {
+        "mcp:searchjiraissuesusingjql": 3,
+        "read": 4,
+        "shell": 28,
+        "write": 6
+      }
+    },
+    "by_prompt": {
+      "s_ff78a9f5817263": {
+        "input_tokens": 86,
+        "output_tokens": 40520,
+        "cache_creation_input_tokens": 1177980,
+        "cache_read_input_tokens": 6390598
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 10,
+    "deleted_sloc": 8,
+    "checkpoints": 6,
+    "span_seconds": 5
+  },
+  "proton_build": "1.7.6-proton.8"
+}

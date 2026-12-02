@@ -1,0 +1,101 @@
+packages/api-gateway/src/Controller/index.ts
+  s_ff78a9f5817263::t_0c3e68e73f2f75 4
+packages/api-gateway/src/Controller/v1/MessagesController.ts
+  s_ff78a9f5817263::t_3b558bb66086fc 37
+packages/api-gateway/src/Bootstrap/Types.ts
+  s_ff78a9f5817263::t_d38b53975ce93b 34
+packages/api-gateway/src/Controller/v1/SharedVaultsController.ts
+  s_ff78a9f5817263::t_c4d316648a2486 27
+  s_ff78a9f5817263::t_5f3f34e7927924 51
+packages/api-gateway/src/Controller/v1/SharedVaultUsersController.ts
+  s_ff78a9f5817263::t_99dfa7b6e23cdf 46
+packages/api-gateway/src/Bootstrap/Container.ts
+  s_ff78a9f5817263::t_6f3ade9a693339 161-163
+  s_ff78a9f5817263::t_613a89512161f9 14
+packages/api-gateway/src/Controller/v1/SharedVaultInvitesController.ts
+  s_ff78a9f5817263::t_cfad5bf2dcf47a 31
+  s_ff78a9f5817263::t_967e53e646e6cf 46
+  s_ff78a9f5817263::t_9285c0ff6191a9 17
+packages/api-gateway/src/Controller/SharedVaultsEntitlementMiddleware.spec.ts
+  s_8e9002b541eb77::t_f8d39355e65d58 1-74
+packages/api-gateway/src/Controller/SharedVaultsEntitlementMiddleware.ts
+  s_8e9002b541eb77::t_216ffc4d78fc57 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cfbb355534607f1fce26e300b77f9f09516dcc5c",
+  "prompts": {},
+  "sessions": {
+    "s_8e9002b541eb77": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "db00d557-1756-420a-93ce-16ccadb9020c",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
+    },
+    "s_ff78a9f5817263": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a52618ef-8165-4f5a-be15-2a3bbe106a57",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": null
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 133,
+    "ai_accepted": 133,
+    "git_diff_deleted_lines": 7,
+    "git_diff_added_lines": 133,
+    "tool_model_breakdown": {
+      "cursor::claude-sonnet-5-5": {
+        "ai_additions": 133,
+        "ai_accepted": 133
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 222,
+        "output_tokens": 74772,
+        "cache_creation_input_tokens": 606290,
+        "cache_read_input_tokens": 13692234
+      },
+      "by_tool_model": {
+        "cursor::claude-sonnet-5-5": {
+          "input_tokens": 222,
+          "output_tokens": 74772,
+          "cache_creation_input_tokens": 606290,
+          "cache_read_input_tokens": 13692234
+        }
+      },
+      "tool_uses": {
+        "grep": 3,
+        "mcp:searchjiraissuesusingjql": 2,
+        "read": 10,
+        "shell": 73,
+        "write": 16
+      }
+    },
+    "by_prompt": {
+      "s_8e9002b541eb77": {
+        "input_tokens": 10,
+        "output_tokens": 2334,
+        "cache_creation_input_tokens": 39473,
+        "cache_read_input_tokens": 75202
+      },
+      "s_ff78a9f5817263": {
+        "input_tokens": 212,
+        "output_tokens": 72438,
+        "cache_creation_input_tokens": 566817,
+        "cache_read_input_tokens": 13617032
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}

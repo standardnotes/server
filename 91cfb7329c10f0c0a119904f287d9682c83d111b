@@ -1,0 +1,85 @@
+packages/auth/src/Domain/UseCase/DeleteOtherSessionsForUser.ts
+  s_ff78a9f5817263::t_8c96ef56e342c3 5
+  s_ff78a9f5817263::t_9b1d67d9dfd607 15-16
+  s_ff78a9f5817263::t_dac9744c5384c1 34,44-51,56-62
+  s_ff78a9f5817263::t_3f2ccd129f93a1 63
+packages/auth/src/Domain/UseCase/DeleteOtherSessionsForUser.spec.ts
+  s_ff78a9f5817263::t_ebc91f240b4eb4 63,65-74
+  s_ff78a9f5817263::t_be4cf50f8c9e31 121
+  s_ff78a9f5817263::t_db86a31e9e26e9 108
+  s_ff78a9f5817263::t_d9587ed45a25e0 88-96
+  s_ff78a9f5817263::t_39b02000fdeee5 13,17-18,20-21
+  s_ff78a9f5817263::t_0db4d15bd9503e 3-4
+  s_ff78a9f5817263::t_111048ea37b366 34-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "91cfb7329c10f0c0a119904f287d9682c83d111b",
+  "prompts": {},
+  "sessions": {
+    "s_ff78a9f5817263": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a52618ef-8165-4f5a-be15-2a3bbe106a57",
+        "model": "composer-2.5"
+      },
+      "human_author": "Antonella Sgarlatta <antonella.sgarlatta@external.proton.ch>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 63,
+    "ai_accepted": 63,
+    "git_diff_deleted_lines": 1,
+    "git_diff_added_lines": 63,
+    "tool_model_breakdown": {
+      "cursor::composer-2.5": {
+        "ai_additions": 63,
+        "ai_accepted": 63
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 163838,
+        "output_tokens": 25435,
+        "cache_creation_input_tokens": 96842,
+        "cache_read_input_tokens": 7672243
+      },
+      "by_tool_model": {
+        "cursor::composer-2.5": {
+          "input_tokens": 163838,
+          "output_tokens": 25435,
+          "cache_creation_input_tokens": 96842,
+          "cache_read_input_tokens": 7672243
+        }
+      },
+      "tool_uses": {
+        "grep": 54,
+        "mcp:searchjiraissuesusingjql": 5,
+        "read": 45,
+        "shell": 11,
+        "subagent": 1,
+        "write": 15
+      }
+    },
+    "by_prompt": {
+      "s_ff78a9f5817263": {
+        "input_tokens": 163838,
+        "output_tokens": 25435,
+        "cache_creation_input_tokens": 96842,
+        "cache_read_input_tokens": 7672243
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 56,
+    "deleted_sloc": 1,
+    "checkpoints": 10,
+    "span_seconds": 8
+  },
+  "proton_build": "1.7.6-proton.8"
+}
