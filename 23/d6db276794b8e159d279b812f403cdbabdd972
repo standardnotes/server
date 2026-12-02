@@ -1,0 +1,72 @@
+packages/domain-core/package.json
+  s_85054acf6c4756::t_30aba7ef93121a 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "23d6db276794b8e159d279b812f403cdbabdd972",
+  "prompts": {},
+  "sessions": {
+    "s_85054acf6c4756": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ed673d8d-d822-4da9-b856-750dbfbcc6c3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Karol Sójko <karolsojko@gmail.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 1,
+    "ai_accepted": 1,
+    "git_diff_deleted_lines": 1,
+    "git_diff_added_lines": 1,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 1,
+        "ai_accepted": 1
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 5,
+        "output_tokens": 987,
+        "cache_creation_input_tokens": 40885,
+        "cache_read_input_tokens": 219626
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 5,
+          "output_tokens": 987,
+          "cache_creation_input_tokens": 40885,
+          "cache_read_input_tokens": 219626
+        }
+      },
+      "tool_uses": {
+        "bash": 3,
+        "mcp__ccd_turn__update_plan": 2
+      }
+    },
+    "by_prompt": {
+      "s_85054acf6c4756": {
+        "input_tokens": 5,
+        "output_tokens": 987,
+        "cache_creation_input_tokens": 40885,
+        "cache_read_input_tokens": 219626
+      }
+    },
+    "origins": [
+      "f5c4dc37cc371c0b18b1a3ad747e04a7b5e04e68"
+    ]
+  },
+  "activity": {
+    "added_sloc": 1,
+    "deleted_sloc": 1,
+    "checkpoints": 1
+  },
+  "proton_build": "1.7.6-proton.8"
+}
