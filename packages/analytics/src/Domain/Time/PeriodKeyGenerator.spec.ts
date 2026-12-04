@@ -195,6 +195,38 @@ describe('PeriodKeyGenerator', () => {
     ])
   })
 
+  it('should generate January daily keys when the current month is different', () => {
+    jest.setSystemTime(new Date(2025, 4, 24, 12))
+
+    const keys = createGenerator().getDiscretePeriodKeys(Period.JanuaryThisYear)
+
+    expect(keys).toHaveLength(31)
+    expect(keys[0]).toBe('2025-1-1')
+    expect(keys[30]).toBe('2025-1-31')
+  })
+
+  it('should generate February keys on January 31 without rolling into March', () => {
+    jest.setSystemTime(new Date(2025, 0, 31, 12))
+
+    const generator = createGenerator()
+    const keys = generator.getDiscretePeriodKeys(Period.FebruaryThisYear)
+
+    expect(generator.getPeriodKey(Period.FebruaryThisYear)).toBe('2025-2')
+    expect(keys).toHaveLength(28)
+    expect(keys[0]).toBe('2025-2-1')
+    expect(keys[27]).toBe('2025-2-28')
+  })
+
+  it('should generate the Q2 monthly keys on May 31', () => {
+    jest.setSystemTime(new Date(2025, 4, 31, 12))
+
+    expect(createGenerator().getDiscretePeriodKeys(Period.Q2ThisYear)).toEqual([
+      '2025-4',
+      '2025-5',
+      '2025-6',
+    ])
+  })
+
   it('should generate period keys for specific months', () => {
     for (const month of months) {
       expect(createGenerator().getDiscretePeriodKeys(month).length >= 28).toBeTruthy()
@@ -294,5 +326,20 @@ describe('PeriodKeyGenerator', () => {
     expect(createGenerator().convertPeriodKeyToPeriod('2022-10')).toEqual(Period.OctoberThisYear)
     expect(createGenerator().convertPeriodKeyToPeriod('2022-11')).toEqual(Period.NovemberThisYear)
     expect(createGenerator().convertPeriodKeyToPeriod('2022-12')).toEqual(Period.DecemberThisYear)
+  })
+
+  it('should convert a monthly period key independently of the local time zone', () => {
+    const originalTimeZone = process.env.TZ
+    process.env.TZ = 'America/Los_Angeles'
+
+    try {
+      expect(createGenerator().convertPeriodKeyToPeriod('2022-10')).toBe(Period.OctoberThisYear)
+    } finally {
+      if (originalTimeZone === undefined) {
+        delete process.env.TZ
+      } else {
+        process.env.TZ = originalTimeZone
+      }
+    }
   })
 })
