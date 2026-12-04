@@ -52,11 +52,11 @@ export class Timer implements TimerInterface {
   }
 
   convertDateToMilliseconds(date: Date): number {
-    return this.convertStringDateToMilliseconds(date.toString())
+    return date.getTime()
   }
 
   convertDateToMicroseconds(date: Date): number {
-    return this.convertStringDateToMicroseconds(date.toString())
+    return this.convertDateToMilliseconds(date) * Time.MicrosecondsInAMillisecond
   }
 
   convertMicrosecondsToSeconds(microseconds: number): number {

@@ -69,13 +69,13 @@ describe('Timer', () => {
   })
 
   it('should convert a date to milliseconds', () => {
-    const timestamp = createTimer().convertDateToMilliseconds(new Date(Date.UTC(2021, 2, 29, 12, 13, 45)))
-    expect(timestamp).toEqual(1617020025000)
+    const timestamp = createTimer().convertDateToMilliseconds(new Date(Date.UTC(2021, 2, 29, 12, 13, 45, 233)))
+    expect(timestamp).toEqual(1617020025233)
   })
 
   it('should convert a date to microseconds', () => {
     const timestamp = createTimer().convertDateToMicroseconds(new Date(Date.UTC(2021, 2, 29, 8, 0, 5, 233)))
-    expect(timestamp).toEqual(1617004805000000)
+    expect(timestamp).toEqual(1617004805233000)
   })
 
   it('should convert a date to iso string', () => {
