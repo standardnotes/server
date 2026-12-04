@@ -18,10 +18,9 @@ export class PeriodKeyGenerator implements PeriodKeyGeneratorInterface {
   ]
 
   convertPeriodKeyToPeriod(periodKey: string): Period {
-    const date = new Date(periodKey)
-    const month = this.getMonth(date)
+    const month = Number(periodKey.split('-')[1])
 
-    return this.MONTHS[+month - 1]
+    return this.MONTHS[month - 1]
   }
 
   getDiscretePeriodKeys(period: Period): string[] {
@@ -208,12 +207,10 @@ export class PeriodKeyGenerator implements PeriodKeyGeneratorInterface {
   }
 
   private generateMonthlyKeysRange(startingMonthIndex: number, endingMonthIndex: number): string[] {
-    const today = new Date()
+    const year = new Date().getFullYear()
     const keys = []
     for (let i = startingMonthIndex; i < endingMonthIndex; i++) {
-      today.setMonth(i)
-      today.setDate(1)
-      keys.push(this.getMonthlyKey(today))
+      keys.push(this.getMonthlyKey(new Date(year, i, 1)))
     }
 
     return keys
@@ -221,17 +218,13 @@ export class PeriodKeyGenerator implements PeriodKeyGeneratorInterface {
 
   private generateDailyKeysRange(month?: number): string[] {
     const today = new Date()
-    if (month) {
-      today.setMonth(month)
-    }
-    const numberOfDays = new Date(today.getFullYear(), today.getMonth() + 1, 0).getDate()
+    const year = today.getFullYear()
+    const targetMonth = month ?? today.getMonth()
+    const numberOfDays = new Date(year, targetMonth + 1, 0).getDate()
 
     const keys = []
     for (let i = 1; i <= numberOfDays; i++) {
-      const date = new Date()
-      date.setMonth(today.getMonth())
-      date.setDate(i)
-      keys.push(this.getDailyKey(date))
+      keys.push(this.getDailyKey(new Date(year, targetMonth, i)))
     }
 
     return keys
